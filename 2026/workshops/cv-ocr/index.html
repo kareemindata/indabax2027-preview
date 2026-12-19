@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="ix-preview" content="1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CV &amp; OCR Workshop — IndabaX Egypt 2026</title>
+<style>
+  :root{
+    --bg:#ffffff; --panel:#f6f7f9; --panel-line:#e7e9ee; --panel-hover:#f0f2f6;
+    --ink:#1d2330; --ink-soft:#5b6472; --time:#2a3040;
+    --link:#1a66d6; --brand:#0f2244; --gold:#e6a740;
+    --talk:#2f6fed; --hands:#12876a; --break:#b0791f; --demo:#7b57d6; --chal:#c9721c; --wrap:#3a4661;
+    --tint:rgba(15,34,68,.04);
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0d111a; --panel:#151b28; --panel-line:#232c3d; --panel-hover:#1a2130;
+      --ink:#eef1f6; --ink-soft:#9aa6bc; --time:#d6def0;
+      --link:#7fb0ff; --brand:#eaf0fb; --gold:#e6a740;
+      --talk:#6ea2ff; --hands:#54c8a6; --break:#e0b25f; --demo:#b79cf5; --chal:#f0a765; --wrap:#a9b6d4;
+      --tint:rgba(255,255,255,.05);
+    }
+  }
+  :root[data-theme="light"]{--bg:#ffffff;--panel:#f6f7f9;--panel-line:#e7e9ee;--panel-hover:#f0f2f6;--ink:#1d2330;--ink-soft:#5b6472;--time:#2a3040;--link:#1a66d6;--brand:#0f2244;--talk:#2f6fed;--hands:#12876a;--break:#b0791f;--demo:#7b57d6;--chal:#c9721c;--wrap:#3a4661;--tint:rgba(15,34,68,.04)}
+  :root[data-theme="dark"]{--bg:#0d111a;--panel:#151b28;--panel-line:#232c3d;--panel-hover:#1a2130;--ink:#eef1f6;--ink-soft:#9aa6bc;--time:#d6def0;--link:#7fb0ff;--brand:#eaf0fb;--talk:#6ea2ff;--hands:#54c8a6;--break:#e0b25f;--demo:#b79cf5;--chal:#f0a765;--wrap:#a9b6d4;--tint:rgba(255,255,255,.05)}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;
+    -webkit-font-smoothing:antialiased;padding:40px 20px}
+  .wrap{max-width:900px;margin:0 auto}
+
+  header{margin-bottom:26px}
+  .eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h1{font-size:clamp(26px,4.6vw,36px);color:var(--brand);font-weight:800;letter-spacing:-.5px;margin-top:8px;text-wrap:balance}
+  .lede{color:var(--ink-soft);font-size:16px;margin-top:8px;max-width:64ch}
+  .rule{height:2px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:16px;border-radius:2px}
+
+  .notebook{display:flex;align-items:center;justify-content:space-between;gap:20px;
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:12px;padding:18px 22px;margin-top:18px}
+  .nb-eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .nb-text h3{font-size:19px;color:var(--ink);margin-top:5px;font-weight:800}
+  .nb-text p{color:var(--ink-soft);font-size:14px;margin-top:5px;max-width:54ch}
+  .nb-actions{display:flex;align-items:center;gap:16px;margin-top:13px;flex-wrap:wrap}
+  .nb-btn{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#20160a;font-weight:800;
+    font-size:14px;text-decoration:none;padding:11px 18px;border-radius:10px;box-shadow:0 8px 22px -12px var(--gold)}
+  .nb-link{color:var(--link);font-size:13.5px;text-decoration:none;font-weight:600}
+  .nb-qr{flex:0 0 auto;text-align:center}
+  .nb-qr img{width:120px;height:120px;background:#fff;padding:8px;border-radius:10px;border:1px solid var(--panel-line);display:block}
+  .nb-qr span{display:block;font-size:11px;color:var(--ink-soft);margin-top:6px;letter-spacing:.4px}
+  @media (max-width:560px){.notebook{flex-direction:column;align-items:flex-start}.nb-qr{align-self:center}}
+  .barhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:26px 2px 12px}
+  .barhead h2{font-size:20px;font-weight:800;color:var(--ink)}
+  .barhead .meta{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+
+  .agenda{display:flex;flex-direction:column;gap:12px}
+  .row{display:grid;grid-template-columns:186px 1fr;align-items:stretch;
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:11px;overflow:hidden;
+    transition:background .15s}
+  .row:hover{background:var(--panel-hover)}
+  .row .stripe{position:absolute;left:0;top:0;bottom:0;width:3px}
+  .time{position:relative;display:flex;align-items:center;gap:10px;padding:16px 14px 16px 18px;
+    border-right:1px solid var(--panel-line);background:var(--tint)}
+  .time .bar{width:3px;align-self:stretch;border-radius:3px;flex:0 0 auto}
+  .time .t{font-size:13.5px;font-weight:700;color:var(--time);font-variant-numeric:tabular-nums;letter-spacing:.2px;white-space:nowrap}
+  .body{padding:15px 18px}
+  .body .title{font-size:16.5px;font-weight:700;color:var(--ink);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .who{color:var(--link);font-size:14.5px;margin-top:3px;font-weight:600}
+  .desc{color:var(--ink-soft);font-size:14.5px;margin-top:5px;max-width:70ch}
+  .desc code{background:var(--tint);padding:1px 5px;border-radius:5px;font-size:13px}
+
+  .tag{font-size:10.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;
+    padding:3px 9px;border-radius:999px;white-space:nowrap}
+  .t-talk{color:var(--talk);background:color-mix(in srgb,var(--talk) 14%,transparent)}
+  .t-hands{color:var(--hands);background:color-mix(in srgb,var(--hands) 15%,transparent)}
+  .t-break{color:var(--break);background:color-mix(in srgb,var(--break) 15%,transparent)}
+  .t-demo{color:var(--demo);background:color-mix(in srgb,var(--demo) 15%,transparent)}
+  .t-chal{color:var(--chal);background:color-mix(in srgb,var(--chal) 16%,transparent)}
+  .t-wrap{color:var(--wrap);background:color-mix(in srgb,var(--wrap) 16%,transparent)}
+  .b-talk{background:var(--talk)}.b-hands{background:var(--hands)}.b-break{background:var(--break)}
+  .b-demo{background:var(--demo)}.b-chal{background:var(--chal)}.b-wrap{background:var(--wrap)}
+
+  footer{margin-top:26px;color:var(--ink-soft);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 16px;
+    border-top:1px solid var(--panel-line);padding-top:16px}
+  footer b{color:var(--ink)}
+  a{color:var(--link)}
+
+  @media (max-width:560px){
+    .row{grid-template-columns:1fr}
+    .time{border-right:0;border-bottom:1px solid var(--panel-line);padding:11px 16px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">IndabaX Egypt 2026 · Day 2 · Hall B</div>
+    <h1>Computer Vision &amp; OCR — Workshop Day</h1>
+    <p class="lede">From Pixels to Text: a hands-on session where you build a complete OCR pipeline that turns images of documents — English <b>and</b> Arabic — into structured, machine-readable text. Facilitated by <span style="color:var(--link);font-weight:600">Rokaya Hussain</span>.</p>
+    <div class="rule"></div>
+  </header>
+
+  <section class="notebook">
+    <div class="nb-text">
+      <div class="nb-eyebrow">Hands-on notebook</div>
+      <h3>Open it in Google Colab — no setup</h3>
+      <p>Download the notebook, then in Google Colab choose File, Upload notebook. Run every cell top-to-bottom. The first run installs the OCR stack (~2 min). Bring a laptop and charger.</p>
+      <div class="nb-actions">
+        <a class="nb-btn" href="CV_OCR_Workshop.ipynb" download>Download the notebook</a>
+        <a class="nb-link" target="_blank" rel="noopener" href="https://colab.research.google.com/">Open Google Colab</a>
+      </div>
+    </div>
+    <div class="nb-qr">
+      <img src="notebook_qr.png" alt="QR code for this workshop page" width="120" height="120">
+      <span>Scan to open this page</span>
+    </div>
+  </section>
+
+  <div class="barhead">
+    <h2>Workshop Day</h2>
+    <div class="meta">≈ 90 minutes · runs in Google Colab, no setup</div>
+  </div>
+
+  <div class="agenda" id="agenda"></div>
+
+  <footer>
+    <span><b>Bring:</b> a laptop + charger.</span>
+    <span><b>Setup:</b> open the Colab notebook and <code style="background:var(--tint);padding:1px 5px;border-radius:5px">Run all</code> at the start.</span>
+    <span><b>Core fits 60 min</b> — trim the break &amp; challenge if the slot is shorter.</span>
+  </footer>
+</div>
+
+<script>
+  var ITEMS = [
+    ["03:00 pm - 03:10 pm","Welcome &amp; the OCR Landscape","talk","Rokaya Hussain",
+      "Why reading text from images is hard, and the two jobs behind it: <b>detection</b> (where is the text) vs <b>recognition</b> (what does it say) — classic vs deep approaches. Everyone opens the Colab and hits Run all."],
+    ["03:10 pm - 03:24 pm","Module 1 · Image Preprocessing (OpenCV)","hands","",
+      "Grayscale, denoise, Otsu threshold and deskew. The mantra: <i>80% of OCR quality is preprocessing.</i>"],
+    ["03:24 pm - 03:36 pm","Module 2 · Classic OCR with Tesseract","hands","",
+      "Whole-page text, page-segmentation modes, and per-word confidence + bounding boxes. See exactly where Arabic starts to break."],
+    ["03:36 pm - 03:42 pm","Break &amp; Q&amp;A","break","",
+      "Stretch, ask questions, and help anyone whose model download lagged on the venue Wi-Fi."],
+    ["03:42 pm - 03:58 pm","Module 3 · Deep OCR with EasyOCR (English + Arabic)","hands","",
+      "A CRAFT text-detector plus a deep recognizer — multilingual <code>['ar','en']</code>, with boxes and confidence in one call. Compare Arabic quality against Tesseract."],
+    ["03:58 pm - 04:10 pm","Module 4 · Build the End-to-End Pipeline","hands","",
+      "One reusable function: image → detect → recognize → filter by confidence → overlay → export structured <b>JSON</b>, ready for a database or downstream NLP."],
+    ["04:10 pm - 04:18 pm","Module 5 · Evaluation &amp; Arabic OCR","demo","",
+      "Measure quality with <b>CER / WER</b> (jiwer). Arabic specifics — RTL, cursive shaping, ligatures, diacritics — and when to reach for PaddleOCR, docTR, Surya or TrOCR."],
+    ["04:18 pm - 04:26 pm","Hands-On Challenge","chal","",
+      "OCR your <b>own</b> image — a receipt, ID card or street sign — then pull out the total with a regex. Share your result with the room."],
+    ["04:26 pm - 04:30 pm","Wrap-up &amp; Resources","wrap","",
+      "Key takeaways, the take-home notebook, next steps (fine-tuning, layout models) and final Q&amp;A."]
+  ];
+  var LABEL={talk:"Talk",hands:"Hands-on",break:"Break",demo:"Live demo",chal:"Challenge",wrap:"Wrap-up"};
+  document.getElementById('agenda').innerHTML = ITEMS.map(function(it){
+    var time=it[0],title=it[1],type=it[2],who=it[3],desc=it[4];
+    return '<div class="row">'
+      + '<div class="time"><span class="bar b-'+type+'"></span><span class="t">'+time+'</span></div>'
+      + '<div class="body"><div class="title">'+title+' <span class="tag t-'+type+'">'+LABEL[type]+'</span></div>'
+      + (who?'<div class="who">'+who+'</div>':'')
+      + (desc?'<div class="desc">'+desc+'</div>':'')
+      + '</div></div>';
+  }).join('');
+</script>
+</body>
+</html>
