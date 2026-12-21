@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="ix-preview" content="1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Organizer — IndabaX Egypt 2026</title>
+<style>
+  :root {
+    --paper: #f4efe4;
+    --card: #ffffff;
+    --ink: #201f1f;
+    --ink-dim: #5b5955;
+    --gold: #a9793a;
+    --gold-soft: #d9ac6a;
+    --rule: #e2e0dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #17150f;
+      --card: #211e17;
+      --ink: #ece6d9;
+      --ink-dim: #a89e8a;
+      --rule: #3a352c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #17150f;
+    --card: #211e17;
+    --ink: #ece6d9;
+    --ink-dim: #a89e8a;
+    --rule: #3a352c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    margin: 0;
+    padding: 3rem 1.25rem 4rem;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    justify-content: center;
+  }
+  .card {
+    width: 100%;
+    max-width: 28rem;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 20px;
+    padding: 2.6rem 2rem 2.2rem;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 24px 50px -28px rgba(0,0,0,0.35);
+  }
+  .seal-watermark {
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 62%;
+    opacity: 0.06;
+    pointer-events: none;
+    z-index: 0;
+  }
+  .wordmark, .photo, .pill, h1, .role, .title, .rule, .event {
+    position: relative;
+    z-index: 1;
+  }
+  .wordmark { height: 3.4rem; object-fit: contain; margin-bottom: 2rem; }
+  .photo {
+    width: 8.5rem;
+    height: 8.5rem;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 1.4rem;
+    background: linear-gradient(135deg, #2a2620, #17150f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid var(--gold);
+  }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo .initials {
+    font-family: Georgia, serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: var(--gold-soft);
+  }
+  .pill {
+    display: inline-block;
+    background: #3a5a52;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.8rem;
+    border-radius: 999px;
+    margin-bottom: 0.9rem;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.65rem;
+    margin: 0 0 0.4rem;
+  }
+  .role {
+    font-size: 0.98rem;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  .title {
+    font-size: 0.9rem;
+    color: var(--ink-dim);
+    line-height: 1.5;
+    margin-bottom: 1.6rem;
+  }
+  .rule {
+    width: 2.4rem;
+    height: 1px;
+    background: var(--rule);
+    margin: 0 auto 1.6rem;
+  }
+  .event {
+    font-size: 0.82rem;
+    color: var(--ink-dim);
+    line-height: 1.6;
+  }
+  .event b { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <img class="seal-watermark" src="../images/logo.png" alt="">
+  <img class="wordmark" src="../images/logo.png" alt="IndabaX Egypt">
+  <div class="photo" id="photoBox"><span class="initials" id="initials"></span></div>
+  <div class="pill">ORGANIZER</div>
+  <h1 id="name">&nbsp;</h1>
+  <div class="role" id="role"></div>
+  <div class="title" id="title"></div>
+  <div class="rule"></div>
+  <div class="event">
+    <b>IndabaX Egypt 2026</b><br>
+    Sunday 16 &ndash; Tuesday 18 August<br>
+    ElGazeera Institute, Mokattam, Cairo
+  </div>
+</div>
+<script>
+(function () {
+  function initials(name) {
+    var skip = { 'prof.': 1, 'dr.': 1, 'eng.': 1 };
+    var words = name.replace(/\./g, ' .').split(/\s+/).filter(function (w) {
+      return w && !skip[w.toLowerCase()] && w !== '.';
+    });
+    var letters = words.map(function (w) { return /[a-zA-Z]/.test(w[0]) ? w[0].toUpperCase() : ''; }).filter(Boolean);
+    return letters.slice(0, 2).join('') || '??';
+  }
+
+  var params = new URLSearchParams(location.search);
+  var slug = params.get('p') || '';
+
+  fetch('data.json').then(function (r) { return r.json(); }).then(function (all) {
+    var d = all[slug];
+    if (!d) {
+      document.getElementById('name').textContent = 'Organizer not found';
+      document.getElementById('photoBox').style.display = 'none';
+      return;
+    }
+    document.title = d.name + ' — IndabaX Egypt 2026';
+    document.getElementById('name').textContent = d.name;
+    document.getElementById('role').textContent = d.role || '';
+    document.getElementById('title').textContent = d.title || '';
+
+    var photoBox = document.getElementById('photoBox');
+    if (d.photo) {
+      var img = document.createElement('img');
+      img.src = '../images/team/' + d.photo + '.jpg';
+      img.alt = d.name;
+      img.onerror = function () {
+        photoBox.innerHTML = '<span class="initials">' + initials(d.name) + '</span>';
+      };
+      photoBox.innerHTML = '';
+      photoBox.appendChild(img);
+    } else {
+      document.getElementById('initials').textContent = initials(d.name);
+    }
+  }).catch(function () {
+    document.getElementById('name').textContent = 'Unable to load';
+  });
+})();
+</script>
+</body>
+</html>

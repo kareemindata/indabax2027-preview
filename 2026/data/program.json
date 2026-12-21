@@ -1,0 +1,181 @@
+{
+ "note": "Frozen copy of the IndabaX Egypt 2026 public program and team, saved 2026-12-17 from that edition's public read-only data. Only fields the archive shows are kept.",
+ "speakers": [
+  {
+   "id": "spk-prof-mahmoud-abdel-aty",
+   "name": "Prof. Mahmoud Abdel-Aty",
+   "title": "Professor of Applied Mathematics and Quantum Information",
+   "org": "Sohag University",
+   "focus": [
+    "Quantum",
+    "AI",
+    "Keynote"
+   ],
+   "rank": 0,
+   "linkedin_url": "https://www.linkedin.com/in/m-abdelaty",
+   "scholar_url": "https://scholar.google.com/citations?user=1m5qGCQAAAAJ&hl=en",
+   "profile_url": "https://www.adu.ac.ae/conferences-competitions/international-conference-on-advancing-sustainable-futures/the-3rd-international-conference-on-advancing-sustainable-futures/prof-mahmoud-abdel-aty"
+  },
+  {
+   "id": "spk-dr-hazem-ali",
+   "name": "Hazem Ali",
+   "title": "CEO, Skytells | Microsoft AI MVP",
+   "org": "Skytells",
+   "focus": [
+    "Production ML",
+    "Systems",
+    "Workshop"
+   ],
+   "rank": 1,
+   "website_url": "https://drhazemali.com/",
+   "profile_url": "https://mvp.microsoft.com/en-US/MVP/profile/4865c7ae-cb5b-4eb5-b128-608b1f9a6ebc",
+   "photo_url": "data/photos/spk-dr-hazem-ali.jpg"
+  },
+  {
+   "id": "spk-asmaa-ahmed-e-osman",
+   "name": "Asmaa Ahmed E. Osman",
+   "title": "Staff AI Vision Scientist, Fawry",
+   "org": "Lecturer, Faculty of Computers and AI, Cairo University",
+   "focus": [
+    "Computer Vision",
+    "Production ML"
+   ],
+   "rank": 2,
+   "profile_url": "https://www.linkedin.com/in/asmaa-a-osman"
+  },
+  {
+   "id": "spk-enas-mostafa",
+   "name": "Enas Mostafa",
+   "title": "CTO and Co-Founder, NoviraHealth",
+   "org": "NoviraHealth",
+   "focus": [
+    "AI for Healthcare",
+    "Medical Imaging"
+   ],
+   "rank": 3,
+   "linkedin_url": "https://eg.linkedin.com/in/enas-mostafa-529b4026",
+   "photo_url": "data/photos/spk-enas-mostafa.jpg"
+  },
+  {
+   "id": "spk-marwa-soudi",
+   "name": "Marwa Soudi",
+   "title": "Senior Consultant, MENA Observatory on Responsible AI",
+   "org": "The American University in Cairo",
+   "focus": [
+    "Responsible AI",
+    "Governance"
+   ],
+   "rank": 4,
+   "linkedin_url": "https://www.linkedin.com/in/marwasoudi/",
+   "photo_url": "data/photos/spk-marwa-soudi.jpg"
+  },
+  {
+   "id": "spk-samhaa-elbeltagy",
+   "name": "Prof. Samhaa El-Beltagy",
+   "title": "Founding Dean, School of IT, Newgiza University",
+   "org": "Chief AI Officer, Nawy",
+   "focus": [
+    "Arabic NLP",
+    "Academia and Industry"
+   ],
+   "rank": 5,
+   "linkedin_url": "https://www.linkedin.com/in/samhaa-el-beltagy-b410a530/",
+   "website_url": "https://www.researchgate.net/profile/Samhaa-El-Beltagy",
+   "scholar_url": "https://scholar.google.com/citations?user=xdz-3qgAAAAJ&hl=en",
+   "photo_url": "data/photos/spk-samhaa-elbeltagy.jpg"
+  },
+  {
+   "id": "spk-samy-ghoniemy",
+   "name": "Prof. Samy Ghoniemy",
+   "title": "Professor of Computer Systems",
+   "org": "Galala University",
+   "focus": [
+    "Quantum",
+    "National AI Strategy"
+   ],
+   "rank": 6,
+   "linkedin_url": "https://www.linkedin.com/in/samy-ghoniemy/",
+   "scholar_url": "https://scholar.google.com/citations?hl=en&user=4OS5sp4AAAAJ",
+   "photo_url": "data/photos/spk-samy-ghoniemy.jpg"
+  },
+  {
+   "id": "spk-zulfiqar-fouad",
+   "name": "Zulfiqar Fouad",
+   "title": "Data Scientist and ML Specialist",
+   "org": "Finaira",
+   "focus": [
+    "AI for Finance",
+    "Risk"
+   ],
+   "rank": 7,
+   "linkedin_url": "https://www.linkedin.com/in/zulfiqar-fouad-0bb16117b",
+   "photo_url": "data/photos/spk-zulfiqar-fouad.jpg"
+  },
+  {
+   "id": "spk-usama-makhlouf",
+   "name": "Usama Ahmed Makhlouf",
+   "title": "Google DeepMind Scholar and NLP Researcher",
+   "focus": [
+    "NLP",
+    "Interpretability"
+   ],
+   "rank": 8,
+   "linkedin_url": "https://www.linkedin.com/in/0ssamaak0/",
+   "photo_url": "data/photos/spk-usama-makhlouf.jpg"
+  },
+  {
+   "id": "spk-amin-rabea",
+   "name": "Amin Mohamed Rabea",
+   "title": "AI Engineer",
+   "org": "Link Development",
+   "focus": [
+    "LLMs",
+    "Agents"
+   ],
+   "rank": 9,
+   "linkedin_url": "https://www.linkedin.com/in/dsesr010/",
+   "photo_url": "data/photos/spk-amin-rabea.jpg"
+  },
+  {
+   "id": "spk-rokaya-hussain",
+   "name": "Rokaya Hussain",
+   "title": "Machine Learning Engineer",
+   "focus": [
+    "Computer Vision",
+    "OCR",
+    "Workshop"
+   ],
+   "rank": 10,
+   "linkedin_url": "https://www.linkedin.com/in/rokaya-hussain-a0ab10189/",
+   "photo_url": "data/photos/spk-rokaya-hussain.jpg"
+  },
+  {
+   "id": "spk-norhan-abd-el-ghany",
+   "name": "Norhan Abd El Ghany",
+   "title": "Co-Founder & CEO @ Bitopia",
+   "org": "Bitopia",
+   "focus": [
+    "Entrepreneurship",
+    "AI",
+    "Leadership"
+   ],
+   "rank": 11,
+   "linkedin_url": "https://www.linkedin.com/in/norhan-abd-el-ghany-0a91a4157/",
+   "photo_url": "data/photos/spk-norhan-abd-el-ghany.jpg"
+  },
+  {
+   "id": "spk-dr-nermin-negied",
+   "name": "Dr. Nermin Negied",
+   "title": "Associate Professor at MSA University",
+   "org": "MSA University",
+   "focus": [
+    "Machine Learning",
+    "Computer Vision",
+    "Academia"
+   ],
+   "rank": 12,
+   "linkedin_url": "https://www.linkedin.com/in/nermin-negied-2a712b92/",
+   "photo_url": "data/photos/spk-dr-nermin-negied.jpg"
+  }
+ ]
+}
